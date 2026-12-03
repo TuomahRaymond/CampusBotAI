@@ -240,4 +240,17 @@ It copies known artifacts into labelled subfolders while leaving the original `r
 
 ## 12. Academic integrity and contribution record
 
-Before submission, add the actual student name, index number, programme, institution, supervisor, and project date. State accurately which parts were implemented by the student and which tools or collaborators assisted. Do not claim hardware testing or real-world safety certification unless those activities were completed and documented.
+Institution: Catholic University of Ghana, Sunyani-Fiapre
+Programme: BSc. Computer Science / AI]
+Supervisor / Lecturer: Prof. Adeboyor Adekoya Felix
+Project Date: December 2026
+
+### Group Members & Contributions
+
+| Name           | Index Number |    Role / Component Implemented |
+
+| Tuomah Raymond | UGR0202310096 | Campus grid modelling, A* route planning, and repository integration |Machine learning models (Logistic Regression, Perceptron, MLP) and evaluation 
+| Boateng Benedict |UGR0202310095 | Fuzzy-logic speed controller and safety reasoning rules |
+  
+
+All simulation environments, datasets, and test suites were developed and verified for this coursework submission. No physical hardware deployment or real-world safety certification is claimed.
