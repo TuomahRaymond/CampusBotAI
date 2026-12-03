@@ -1,0 +1,15 @@
+{
+    "total_tasks": 30,
+    "successful_deliveries": 30,
+    "failed_deliveries": 0,
+    "delivery_success_rate_percent": 100.0,
+    "average_successful_path_cost": 14.9,
+    "average_movements_per_task": 13.7,
+    "average_replanning_per_task": 0.5,
+    "total_replanning_events": 15,
+    "total_safety_stops": 0,
+    "dynamic_obstacle_tasks_expected": 15,
+    "dynamic_obstacles_added": 15,
+    "dynamic_obstacle_replans_verified": 15,
+    "random_seed": 42
+}

@@ -1,0 +1,82 @@
+{
+    "dataset_samples": 2000,
+    "training_samples": 1600,
+    "testing_samples": 400,
+    "number_of_features": 4,
+    "gradient_check": {
+        "passed": true,
+        "maximum_relative_difference": 1.7321462446312384e-10,
+        "parameter_differences": {
+            "weights_input_hidden": 1.7321462446312384e-10,
+            "bias_hidden": 6.49072886622629e-11,
+            "weights_hidden_output": 1.1636772165295926e-11,
+            "bias_output": 5.73136670061312e-12
+        }
+    },
+    "model_comparison": {
+        "custom_mlp": {
+            "accuracy": 0.64,
+            "precision": 0.6430976430976431,
+            "recall": 0.834061135371179,
+            "f1_score": 0.7262357414448668,
+            "confusion_matrix": [
+                [
+                    65,
+                    106
+                ],
+                [
+                    38,
+                    191
+                ]
+            ]
+        },
+        "custom_logistic": {
+            "accuracy": 0.6925,
+            "precision": 0.6948529411764706,
+            "recall": 0.8253275109170306,
+            "f1_score": 0.7544910179640718,
+            "confusion_matrix": [
+                [
+                    88,
+                    83
+                ],
+                [
+                    40,
+                    189
+                ]
+            ]
+        },
+        "custom_perceptron": {
+            "accuracy": 0.4725,
+            "precision": 0.5292207792207793,
+            "recall": 0.7117903930131004,
+            "f1_score": 0.6070763500931099,
+            "confusion_matrix": [
+                [
+                    26,
+                    145
+                ],
+                [
+                    66,
+                    163
+                ]
+            ]
+        },
+        "reference_mlp": {
+            "accuracy": 0.6925,
+            "precision": 0.6962962962962963,
+            "recall": 0.8209606986899564,
+            "f1_score": 0.7535070140280561,
+            "confusion_matrix": [
+                [
+                    89,
+                    82
+                ],
+                [
+                    41,
+                    188
+                ]
+            ]
+        }
+    }
+}

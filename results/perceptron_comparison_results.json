@@ -1,0 +1,50 @@
+{
+    "custom_perceptron": {
+        "accuracy": 0.4725,
+        "precision": 0.5292207792207793,
+        "recall": 0.7117903930131004,
+        "f1_score": 0.6070763500931099,
+        "confusion_matrix": [
+            [
+                26,
+                145
+            ],
+            [
+                66,
+                163
+            ]
+        ]
+    },
+    "custom_logistic": {
+        "accuracy": 0.6925,
+        "precision": 0.6948529411764706,
+        "recall": 0.8253275109170306,
+        "f1_score": 0.7544910179640718,
+        "confusion_matrix": [
+            [
+                88,
+                83
+            ],
+            [
+                40,
+                189
+            ]
+        ]
+    },
+    "reference_perceptron": {
+        "accuracy": 0.5725,
+        "precision": 0.5728643216080402,
+        "recall": 0.9956331877729258,
+        "f1_score": 0.7272727272727273,
+        "confusion_matrix": [
+            [
+                1,
+                170
+            ],
+            [
+                1,
+                228
+            ]
+        ]
+    }
+}

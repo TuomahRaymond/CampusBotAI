@@ -1,0 +1,31 @@
+task,start,destination,success,movements,path_cost,planning_count,replanning_count,dynamic_obstacle_expected,dynamic_obstacle_added,obstacle_replanning_confirmed,obstacle_position,safety_stops
+1,"(12, 6)","(1, 10)",True,15,15.0,1,0,False,False,False,None,0
+2,"(0, 18)","(13, 10)",True,21,21.0,2,1,True,True,True,"(1, 16)",0
+3,"(4, 18)","(3, 18)",True,1,1.0,1,0,False,False,False,None,0
+4,"(3, 1)","(1, 13)",True,14,17.0,2,1,True,True,True,"(1, 2)",0
+5,"(13, 10)","(1, 9)",True,17,17.0,1,0,False,False,False,None,0
+6,"(10, 18)","(7, 10)",True,11,12.5,2,1,True,True,True,"(7, 18)",0
+7,"(1, 0)","(0, 18)",True,19,19.0,1,0,False,False,False,None,0
+8,"(1, 7)","(2, 18)",True,14,18.5,2,1,True,True,True,"(1, 10)",0
+9,"(3, 6)","(8, 1)",True,10,10.0,1,0,False,False,False,None,0
+10,"(11, 6)","(0, 18)",True,23,26.0,2,1,True,True,True,"(8, 6)",0
+11,"(9, 18)","(2, 6)",True,19,19.0,1,0,False,False,False,None,0
+12,"(13, 7)","(12, 18)",True,14,18.5,2,1,True,True,True,"(13, 10)",0
+13,"(13, 5)","(9, 6)",True,5,5.0,1,0,False,False,False,None,0
+14,"(7, 9)","(3, 1)",True,14,17.0,2,1,True,True,True,"(7, 6)",0
+15,"(7, 13)","(10, 18)",True,8,8.0,1,0,False,False,False,None,0
+16,"(4, 18)","(13, 19)",True,12,15.0,2,1,True,True,True,"(7, 18)",0
+17,"(0, 1)","(13, 13)",True,25,25.0,1,0,False,False,False,None,0
+18,"(13, 19)","(1, 16)",True,17,21.5,2,1,True,True,True,"(11, 18)",0
+19,"(13, 5)","(7, 10)",True,11,11.0,1,0,False,False,False,None,0
+20,"(13, 13)","(6, 18)",True,16,16.0,2,1,True,True,True,"(13, 16)",0
+21,"(1, 9)","(1, 7)",True,2,2.0,1,0,False,False,False,None,0
+22,"(7, 4)","(1, 8)",True,12,15.0,2,1,True,True,True,"(6, 6)",0
+23,"(7, 1)","(7, 0)",True,1,1.0,1,0,False,False,False,None,0
+24,"(13, 19)","(1, 1)",True,30,30.0,2,1,True,True,True,"(11, 18)",0
+25,"(13, 9)","(7, 14)",True,11,11.0,1,0,False,False,False,None,0
+26,"(9, 1)","(1, 11)",True,18,18.0,2,1,True,True,True,"(6, 1)",0
+27,"(7, 4)","(1, 6)",True,8,8.0,1,0,False,False,False,None,0
+28,"(9, 12)","(5, 6)",True,10,13.0,2,1,True,True,True,"(7, 11)",0
+29,"(14, 12)","(12, 1)",True,13,13.0,1,0,False,False,False,None,0
+30,"(11, 18)","(7, 2)",True,20,23.0,2,1,True,True,True,"(8, 18)",0
